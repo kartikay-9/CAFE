@@ -1,0 +1,6 @@
+{
+  "name": "Snackyaard",
+  "description": "Where Every Craving Meets Comfort - Modern Lifestyle Café",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
